@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Divyansh Sah — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Great+Vibes&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 4K Crimson Smoke Fixed Backdrop (Pic 2 Atmosphere) -->
+  <div class="backdrop-4k" aria-hidden="true">
+    <img src="assets/bg-4k.jpg" alt="" class="backdrop-img" />
+    <div class="backdrop-glow"></div>
+    <div class="backdrop-vignette"></div>
+  </div>
+
+  <!-- Top Brand Title (Pic 1 Signature Presentation) -->
+  <header class="top-showcase-title" id="home">
+    <div class="title-lockup">
+      <span class="title-main">Portfolio</span>
+      <span class="title-script">Divyansh Sah</span>
+    </div>
+  </header>
+
+  <!-- Sticky Floating Nav (appears smoothly once scrolled past hero card) -->
+  <div class="sticky-nav-shell" id="sticky-nav">
+    <div class="nav-inner">
+      <a href="#home" class="brand-mark">
+        <span>Divyansh Sah</span>
+      </a>
+      <nav class="pill-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <a href="#contact" class="btn-cta-sm">Let's Talk</a>
+    </div>
+  </div>
+
+  <main class="page-wrap">
+    <!-- Hero Showcase Card (Pic 1 Layout + Pic 2 Portrait & 4K Smoke) -->
+    <section class="hero-section">
+      <div class="hero-card" id="hero-card">
+        <!-- Card Inner Navbar -->
+        <div class="card-navbar">
+          <a href="#home" class="brand-mark">
+            <span>Divyansh Sah</span>
+          </a>
+
+          <nav class="pill-nav" aria-label="Hero Navigation">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#portfolio" class="nav-link">Portfolio</a>
+            <a href="#testimonials" class="nav-link">Testimonials</a>
+            <a href="#contact" class="nav-link">Contact</a>
+          </nav>
+
+          <a href="#contact" class="btn-cta-sm">Let's Talk</a>
+        </div>
+
+        <!-- Hero Split Stage -->
+        <div class="hero-grid">
+          <!-- Left: Studio Portrait Blended Seamlessly into Crimson Halo -->
+          <div class="hero-portrait-col">
+            <div class="portrait-aura" aria-hidden="true"></div>
+            <div class="portrait-frame" id="portrait-frame">
+              <img src="assets/portrait.jpg" alt="Divyansh Sah portrait" class="portrait-img" />
+            </div>
+          </div>
+
+          <!-- Right: Editorial Intro Stack -->
+          <div class="hero-content-col">
+            <div class="status-pill">
+              <span class="status-dot"></span>
+              <span>AVAILABLE FOR PROJECTS</span>
+            </div>
+
+            <h1 class="hero-heading">
+              Hi, I'm <span class="name-accent">Divyansh Sah.</span>
+            </h1>
+
+            <p class="hero-role">CREATIVE DEVELOPER &amp; VISUAL DESIGNER</p>
+
+            <p class="hero-bio">
+              I craft bold digital experiences, motion-driven web interfaces, and
+              premium visual identities for ambitious brands — clean, considered, and unforgettable.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#portfolio" class="btn-primary">
+                <span>View Portfolio</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="#contact" class="btn-secondary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Contact Me</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Direct Email & Scroll Cue below Hero Frame (matching Pic 1) -->
+      <div class="hero-footer-strip">
+        <button class="email-strip-btn" id="copy-email-hero" title="Click to copy email">
+          <span>divyanshsah015@gmail.com</span>
+          <span class="copy-tag">Copy</span>
+        </button>
+        <a href="#about" class="explore-cue">
+          <span>Explore</span>
+          <span class="arrow-bounce">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-block reveal" id="about">
+      <div class="section-head">
+        <span class="section-kicker">01 // ABOUT ME</span>
+        <h2>Blending Cinema Aesthetics with Interactive Code.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="glass-panel about-story">
+          <p class="lead">
+            I'm <strong>Divyansh Sah</strong>, a multidisciplinary visual designer and front-end creator focused on dark-luxury aesthetics, tactile scroll choreography, and memorable brand systems.
+          </p>
+          <p class="sub">
+            Whether it's an Apple-grade product reveal, a high-converting portfolio, or a cohesive brand identity, every detail is engineered for smooth motion, clarity, and visual impact.
+          </p>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <strong>03+</strong>
+              <span>Years Creating</span>
+            </div>
+            <div class="stat-box">
+              <strong>25+</strong>
+              <span>Projects Delivered</span>
+            </div>
+            <div class="stat-box">
+              <strong>4K</strong>
+              <span>Visual Precision</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-num">01</span>
+            <h3>Motion &amp; Scroll Web</h3>
+            <p>Smooth inertial scrubbing, canvas animation, and micro-interactions at 60–120fps.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-num">02</span>
+            <h3>Brand Identity</h3>
+            <p>Typography-led logos, visual guidelines, and bold editorial art direction.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-num">03</span>
+            <h3>UI / UX Systems</h3>
+            <p>Responsive web apps, design tokens, and high-craft dark-mode interfaces.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-num">04</span>
+            <h3>Creative Direction</h3>
+            <p>Atmospheric lighting, 4K visual compositions, and storytelling layouts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section-block reveal" id="portfolio">
+      <div class="section-head head-row">
+        <div>
+          <span class="section-kicker">02 // SELECTED WORKS</span>
+          <h2>Crafted Projects &amp; Visual Studies</h2>
+        </div>
+        <div class="filter-pills" id="portfolio-filters">
+          <button class="filter-pill active" data-filter="all">All Works</button>
+          <button class="filter-pill" data-filter="motion">Motion &amp; Web</button>
+          <button class="filter-pill" data-filter="brand">Brand Identity</button>
+          <button class="filter-pill" data-filter="ui">UI Systems</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <article class="project-card" data-category="motion" data-project="crimson-noir">
+          <div class="project-thumb thumb-reel">
+            <video src="assets/reel.mp4" muted loop playsinline autoplay></video>
+            <span class="project-badge">Featured · Scroll Engine</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Motion &amp; Web · 2026</div>
+            <h3>Crimson Noir — Scroll Cinema</h3>
+            <p>200-frame sub-blend canvas scrubbing with Lenis-style wheel inertia and live color grading.</p>
+            <span class="project-link">Inspect Case Study →</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="brand" data-project="obsidian-atelier">
+          <div class="project-thumb thumb-art thumb-art-1">
+            <div class="thumb-graphic">
+              <span class="tg-kicker">LUXURY EDITORIAL</span>
+              <strong>OBSIDIAN</strong>
+            </div>
+            <span class="project-badge">Brand System</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Brand Identity · 2026</div>
+            <h3>Obsidian Atelier Identity</h3>
+            <p>High-contrast serif monogram, packaging suite, and crimson-noir campaign direction.</p>
+            <span class="project-link">Inspect Case Study →</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ui" data-project="velvet-pulse">
+          <div class="project-thumb thumb-art thumb-art-2">
+            <div class="thumb-graphic">
+              <span class="tg-kicker">AUDIO INTERFACE</span>
+              <strong>VELVET PULSE</strong>
+            </div>
+            <span class="project-badge">UI / UX</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">UI Systems · 2025</div>
+            <h3>Velvet Pulse Synth Suite</h3>
+            <p>Dark tactile spatial audio console designed for low-light studio mastering sessions.</p>
+            <span class="project-link">Inspect Case Study →</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="motion" data-project="noir-lookbook">
+          <div class="project-thumb thumb-art thumb-art-3">
+            <div class="thumb-graphic">
+              <span class="tg-kicker">INTERACTIVE STORY</span>
+              <strong>AFTER HOURS</strong>
+            </div>
+            <span class="project-badge">Web Experience</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Motion &amp; Web · 2025</div>
+            <h3>After Hours Lookbook</h3>
+            <p>Horizontal kinetic typography and chiaroscuro portrait transitions for an editorial release.</p>
+            <span class="project-link">Inspect Case Study →</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ui" data-project="apex-telemetry">
+          <div class="project-thumb thumb-art thumb-art-4">
+            <div class="thumb-graphic">
+              <span class="tg-kicker">PRODUCT ANALYTICS</span>
+              <strong>APEX OS</strong>
+            </div>
+            <span class="project-badge">Design System</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">UI Systems · 2025</div>
+            <h3>Apex Telemetry Workspace</h3>
+            <p>Real-time dark mode analytics platform with modular glass tokens and keyboard workflows.</p>
+            <span class="project-link">Inspect Case Study →</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="brand" data-project="scarlet-type">
+          <div class="project-thumb thumb-art thumb-art-5">
+            <div class="thumb-graphic">
+              <span class="tg-kicker">TYPE &amp; POSTERS</span>
+              <strong>SIGNAL 09</strong>
+            </div>
+            <span class="project-badge">Visual Direction</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Brand Identity · 2025</div>
+            <h3>Signal 09 Exhibition</h3>
+            <p>Poster series, motion teasers, and wayfinding graphics built around scarlet studio smoke.</p>
+            <span class="project-link">Inspect Case Study →</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-block reveal" id="testimonials">
+      <div class="section-head">
+        <span class="section-kicker">03 // TESTIMONIALS</span>
+        <h2>Trusted by Founders &amp; Creative Teams</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <blockquote class="quote-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>“Divyansh transformed our product launch into a cinematic scroll experience. Every transition felt deliberate, fluid, and unmistakably premium.”</p>
+          <footer>
+            <strong>Aarav Mehta</strong>
+            <span>Founder, Studio Meridian</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="quote-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>“Rare blend of sharp visual taste and clean engineering. He nailed our dark-luxury identity on the very first concept round.”</p>
+          <footer>
+            <strong>Riya Kapoor</strong>
+            <span>Creative Lead, Noir Collective</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="quote-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>“Fast communication, obsessive attention to lighting and typography, and rock-solid responsiveness across desktop and mobile.”</p>
+          <footer>
+            <strong>Kabir Verma</strong>
+            <span>Product Director, Apex Labs</span>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-block reveal" id="contact">
+      <div class="contact-card">
+        <div class="contact-info">
+          <span class="section-kicker">04 // LET'S TALK</span>
+          <h2>Have a bold project in mind?</h2>
+          <p>
+            I'm currently open for freelance collaborations, brand identities, and interactive web experiences. Reach out directly anytime.
+          </p>
+
+          <div class="direct-email-box">
+            <span class="email-label">DIRECT EMAIL</span>
+            <a href="mailto:divyanshsah015@gmail.com" class="email-address">divyanshsah015@gmail.com</a>
+            <div class="email-actions">
+              <a href="mailto:divyanshsah015@gmail.com?subject=Project%20Inquiry%20%E2%80%94%20Divyansh%20Sah" class="btn-primary">Send Email →</a>
+              <button type="button" class="btn-secondary" id="copy-email-contact">Copy Address</button>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <div class="field">
+              <label for="c-name">Your Name</label>
+              <input type="text" id="c-name" placeholder="Alex Rivera" required />
+            </div>
+            <div class="field">
+              <label for="c-email">Your Email</label>
+              <input type="email" id="c-email" placeholder="alex@company.com" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="c-scope">Project Type</label>
+            <select id="c-scope">
+              <option value="Interactive Portfolio / Web Experience">Interactive Portfolio / Web Experience</option>
+              <option value="Brand Identity &amp; Visual Design">Brand Identity &amp; Visual Design</option>
+              <option value="Motion &amp; Scroll Animation">Motion &amp; Scroll Animation</option>
+              <option value="UI / UX Product Design">UI / UX Product Design</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="c-msg">Project Details</label>
+            <textarea id="c-msg" rows="4" placeholder="Tell me about your timeline, vision, and goals..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">Launch Inquiry to divyanshsah015@gmail.com →</button>
+          <p class="form-note" id="form-note"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-glow-line" aria-hidden="true"></div>
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">Divyansh <span>Sah</span></a>
+          <p class="footer-tagline">
+            Creative Developer &amp; Visual Designer crafting crimson-noir interfaces, motion-driven web experiences, and standout brand identities.
+          </p>
+          <div class="footer-status">
+            <span class="status-dot"></span>
+            <span>Available for new projects</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Capabilities</h4>
+          <ul>
+            <li><a href="#about">Scroll &amp; Motion Web</a></li>
+            <li><a href="#about">Brand Identity</a></li>
+            <li><a href="#about">UI / UX Systems</a></li>
+            <li><a href="#about">Creative Direction</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-connect">
+          <h4>Get in Touch</h4>
+          <a href="mailto:divyanshsah015@gmail.com" class="footer-email">divyanshsah015@gmail.com</a>
+          <div class="footer-actions">
+            <button type="button" class="footer-copy-btn" id="copy-email-footer">Copy Email</button>
+            <a href="#contact" class="footer-cta-link">Let's Talk →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 <strong>Divyansh Sah</strong>. All rights reserved.</span>
+        <a href="#home" class="back-top">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">✕</button>
+      <div class="modal-media" id="modal-media"></div>
+      <div class="modal-content">
+        <span class="section-kicker" id="modal-kicker">CASE STUDY</span>
+        <h3 id="modal-title">Project Title</h3>
+        <p id="modal-desc"></p>
+        <div class="modal-tags" id="modal-tags"></div>
+        <a href="#contact" class="btn-primary" id="modal-cta">Request Similar Project →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
